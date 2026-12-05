@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hawaii Player 개인용 Chrome 확장 프로그램의 개인정보처리방침">
+  <title>개인정보처리방침 | Hawaii Player 개인용</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #f4f7fb;
+      --surface: #fff;
+      --text: #17243a;
+      --muted: #48566d;
+      --line: #d9e1ec;
+      --accent: #124b9e;
+      --tint: #edf4ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.75 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    main {
+      max-width: 52rem;
+      margin: clamp(0rem, 5vw, 3rem) auto;
+      padding: clamp(1.25rem, 5vw, 3rem);
+      background: var(--surface);
+    }
+    header { border-bottom: 3px solid var(--accent); padding-bottom: 1.25rem; }
+    header p, footer { color: var(--muted); }
+    .product { margin: 0; color: var(--accent); font-weight: 700; }
+    h1 { margin: .2rem 0 .65rem; font-size: clamp(1.85rem, 5vw, 2.65rem); line-height: 1.25; }
+    h2 { margin: 0 0 .65rem; font-size: 1.3rem; line-height: 1.4; }
+    p, ul, dl { margin: .6rem 0 0; }
+    ul { padding-inline-start: 1.35rem; }
+    li + li { margin-top: .55rem; }
+    section { padding-block: 1.45rem; }
+    section + section, footer { border-top: 1px solid var(--line); }
+    dt { margin-top: .85rem; font-weight: 700; }
+    dd { margin: .15rem 0 0; }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .notice { padding: .85rem 1rem; background: var(--tint); border-inline-start: 3px solid var(--accent); }
+    footer { padding-top: 1rem; font-size: .9rem; }
+    @media print {
+      body, main { background: #fff; }
+      main { max-width: none; margin: 0; padding: 0; }
+      h2, dt { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="product">Hawaii Player 개인용</p>
+      <h1>개인정보처리방침</h1>
+      <p>최종 수정일 <time datetime="2026-12-05">2026년 12월 5일</time></p>
+      <p>이 방침은 Hawaii Player 개인용 Chrome 확장 프로그램에 적용됩니다. 개인용은 별도 회원가입 없이 사용하며, Gemini 기능은 사용자가 입력한 개인 API 키로 작동합니다.</p>
+    </header>
+
+    <section aria-labelledby="data">
+      <h2 id="data">처리하는 데이터와 이용 목적</h2>
+      <dl>
+        <dt>I-Class 강의·학습 정보</dt>
+        <dd>I-Class 페이지의 과목명과 강의명, 링크·식별값, 재생 시간·상태, 출석 상태·인정 기간·요구 시간, 과제·퀴즈 일정과 공지사항을 기능에 필요한 범위에서 읽습니다. 강의 목록, 재생 관리, 출석 알림, 일정 표시 및 영상 다운로드에 사용합니다. 조회 결과를 계정별로 구분하기 위해 I-Class 프로필 링크에서 계정 식별값을 읽어 브라우저에 저장할 수 있습니다. 사이트 조회에는 브라우저의 기존 I-Class 로그인 세션을 이용합니다.</dd>
+        <dt>Gemini API 키와 설정</dt>
+        <dd>사용자가 입력한 키를 Chrome 확장 프로그램의 로컬 저장소에 보관하고 Gemini API 요청을 인증할 때 사용합니다. 기능 설정, 강의 목록과 진행 상태, 이 브라우저의 Gemini 요청 횟수 및 요청 시각도 기능 유지와 한도 표시에 사용합니다.</dd>
+        <dt>강의 영상·전사문과 퀴즈 자료</dt>
+        <dd>전사·자막 기능을 사용하면 브라우저에서 강의 영상의 음성을 텍스트로 바꿉니다. 요약 자료를 준비할 때는 영상에서 화면 이미지를 추출합니다. 퀴즈 풀이를 실행하면 문제의 번호·식별값·유형·본문, 보기 및 포함된 이미지를 읽습니다. 생성된 요약·답안·해설과 퀴즈 자료는 결과 표시와 아카이브 기능에 사용합니다.</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="external">
+      <h2 id="external">외부 서비스로 전송되는 데이터</h2>
+      <dl>
+        <dt>Google Gemini API</dt>
+        <dd>퀴즈 풀이를 실행하거나 강의 요약을 요청하면 브라우저가 Google Gemini API에 HTTPS로 직접 요청합니다. 강의 자동 요약을 켜면 프로그램이 준비된 강의의 요약 요청을 자동으로 보냅니다.</dd>
+      </dl>
+      <ul>
+        <li><strong>퀴즈 풀이</strong> — 문제 번호·식별값·유형, 문제 본문, 보기와 해당 이미지를 보냅니다.</li>
+        <li><strong>강의 요약</strong> — 강의 제목·길이, 음성 전사문, 추출한 화면 이미지와 각 이미지의 영상 내 시각을 보냅니다. 강의 영상·음성 원본은 브라우저에서 처리합니다.</li>
+        <li><strong>요청 인증</strong> — 사용자의 Gemini API 키를 위 요청의 인증에 사용합니다. 요청과 응답은 운영자 서버를 거치지 않습니다.</li>
+      </ul>
+      <p>Google의 보관과 이용 방식은 해당 Google 프로젝트에 적용되는 이용 조건에 따릅니다. 무료 서비스에서는 요청 내용과 생성 결과가 서비스 개선에 쓰이거나 검토될 수 있습니다. 유료 서비스에서는 요청 내용과 생성 결과를 제품 개선에 사용하지 않는 조건이 적용되며, 안전과 보안 등의 목적으로 제한된 기간 동안 기록될 수 있습니다. Google은 서비스 운영 과정에서 데이터를 국외에서 처리할 수 있습니다. <a href="https://aistudio.google.com/docs/terms">Gemini API 추가 서비스 약관</a> · <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a></p>
+      <dl>
+        <dt>인하대학교 I-Class 및 사이트가 지정한 미디어 서버</dt>
+        <dd>수강 정보 조회, 재생, 다운로드 및 로컬 전사 준비 과정에서 해당 페이지·미디어 서버로 필요한 요청을 보냅니다. I-Class 요청에는 브라우저의 로그인 세션이 포함될 수 있으며, 해당 사이트의 접속·이용 기록 처리는 사이트의 운영 기준에 따릅니다. <a href="https://learn.inha.ac.kr/">인하대학교 I-Class</a></dd>
+        <dt>Hugging Face 및 모델 파일 제공 서버</dt>
+        <dd>전사 모델이 필요하고 브라우저에 해당 파일이 없으면 공개 Whisper 모델 및 설정 파일을 내려받고 브라우저에 캐시합니다. 이때 접속 IP 주소 등 일반적인 파일 요청 정보가 제공자에게 전달될 수 있습니다. 강의 영상·음성·전사문, 퀴즈 자료와 Gemini API 키는 모델 다운로드 요청에 포함되지 않습니다. <a href="https://huggingface.co/privacy">Hugging Face 개인정보처리방침</a></dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="retention">
+      <h2 id="retention">보관 및 삭제</h2>
+      <ul>
+        <li><strong>API 키와 설정</strong> — 사용자가 변경하거나 삭제할 때까지 브라우저의 확장 프로그램 저장소에 남습니다. 설정의 <strong>Gemini 개인 키 → 삭제</strong>로 저장한 키를 지울 수 있습니다.</li>
+        <li><strong>목록·조회 캐시</strong> — 강의 목록은 개별 제거 또는 <strong>Reset</strong>으로 비울 수 있습니다. 일정·공지 등의 조회 결과는 같은 계정에서 재사용하며, 다시 조회하면 갱신됩니다.</li>
+        <li><strong>전사·요약 임시 자료</strong> — 영상은 브라우저 메모리 또는 임시 저장소에서 처리하며 작업이 끝나거나 연결이 종료되면 정리합니다. 전사 중간 결과와 요약 준비 자료는 재개를 위해 제한적으로 저장할 수 있습니다. 준비 자료는 생성 후 6시간까지 재사용할 수 있으며, 강의 창 종료나 상태 변경, 다음 정리 시점에 제거됩니다.</li>
+        <li><strong>퀴즈·요약 아카이브</strong> — 요약 결과와 퀴즈의 문제·보기·이미지·답안·해설을 같은 기기의 브라우저에 저장합니다. 결과는 최근 최대 20개를 보관하며 확장 프로그램의 <strong>퀴즈·요약</strong> 목록에서 개별 삭제할 수 있습니다.</li>
+        <li><strong>확장 프로그램 삭제</strong> — Chrome에서 확장 프로그램을 삭제하면 확장 프로그램의 로컬 저장 데이터가 제거됩니다. 직접 내려받은 영상·HTML 파일은 다운로드 위치에서 삭제할 수 있습니다. Google에 이미 전송된 데이터에는 Google의 보관·삭제 기준이 적용됩니다.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="choices">
+      <h2 id="choices">이용자의 선택과 권리</h2>
+      <p>설정에서 <strong>퀴즈 풀이</strong>, <strong>강의 자동 요약</strong>, <strong>실시간 요약 및 자막</strong>을 각각 조정할 수 있습니다. Gemini 요청을 피하려면 퀴즈 풀이와 자동 요약을 끄고 수동 요약도 실행하지 않으면 됩니다. API 키를 삭제하면 이후 Gemini 요청에 사용할 인증 정보가 제거됩니다.</p>
+      <p class="notice">Gemini를 실행하기 전에 전송 대상 자료를 확인해 주세요. 무료 Gemini API에 개인정보·민감정보·기밀정보가 들어 있는 자료를 보내지 마세요.</p>
+      <p>데이터 사용은 위에 설명한 기능 제공과 문의 대응으로 제한합니다. 광고 목적의 사용·판매를 하지 않으며, Google API에서 받은 데이터는 Chrome 웹 스토어 사용자 데이터 정책 및 제한된 사용 요건에 따라 처리합니다. <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use/">Chrome 웹 스토어 제한된 사용 정책</a></p>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">개인정보 문의</h2>
+      <p>운영자 및 개인정보 문의 담당자 <strong>LSH</strong><br>
+        이메일 <a href="mailto:howailabs@gmail.com">howailabs@gmail.com</a></p>
+      <p>열람·정정·삭제·처리 정지 등 개인정보 관련 요청을 위 주소로 접수할 수 있습니다. 문의에 포함된 이메일 주소와 내용은 답변 및 요청 처리에 필요한 기간에 한해 이용·보관합니다. 문의에 비밀번호나 Gemini API 키를 첨부하지 마세요.</p>
+    </section>
+
+    <section aria-labelledby="page">
+      <h2 id="page">공개 페이지와 방침 변경</h2>
+      <p>이 페이지는 정적 문서이며 자체 분석 도구나 추적 스크립트를 사용하지 않습니다. GitHub Pages에 게시된 페이지를 방문하면 GitHub가 보안 목적으로 방문자의 IP 주소를 기록할 수 있습니다. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages 데이터 수집 안내</a></p>
+      <p>이 방침은 공개 게시일부터 적용합니다. 처리 항목이나 전송 방식이 달라질 경우 이 페이지의 내용과 수정일을 갱신합니다.</p>
+    </section>
+
+    <footer>Hawaii Player 개인용 · 개인정보처리방침</footer>
+  </main>
+</body>
+</html>
